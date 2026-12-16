@@ -1,0 +1,37 @@
+.showcase [data-key="title"]{left:22.513812%;top:1.289134%;width:54.903315%;height:21.362799%}
+.showcase [data-key="home"]{left:1.795580%;top:22.744015%;width:24.033149%;height:33.517495%}
+.showcase [data-key="stem"]{left:26.035912%;top:22.744015%;width:23.825967%;height:33.517495%}
+.showcase [data-key="typing"]{left:50.000000%;top:22.744015%;width:24.102210%;height:33.517495%}
+.showcase [data-key="music"]{left:74.240331%;top:22.744015%;width:23.964088%;height:33.517495%}
+.showcase [data-key="classroom"]{left:11.602210%;top:56.537753%;width:25.345304%;height:35.819521%}
+.showcase [data-key="creative"]{left:37.292818%;top:56.537753%;width:25.345304%;height:35.819521%}
+.showcase [data-key="bonus"]{left:62.845304%;top:56.537753%;width:25.552486%;height:35.819521%}
+*{box-sizing:border-box}
+html{min-height:100%;background:#fff}
+body{margin:0;min-height:100svh;background:#fff}
+img{display:block;max-width:100%;height:auto}
+a{display:block;text-decoration:none;border-radius:20%}
+a:focus-visible{outline:4px solid #381172;outline-offset:3px}
+a:hover img{filter:brightness(1.045)}
+.showcase{position:relative;width:min(100%,calc(100svh * 4 / 3),1240px);aspect-ratio:4/3;margin:auto;background:white url(stage.png) center/100% 100% no-repeat}
+.showcase [data-key]{position:absolute;margin:0}
+.showcase a img,.showcase h1 img{width:100%;height:100%}
+header{padding:16px 14px 4px;max-width:1080px;margin:auto}
+header h1{margin:0 auto 9px;max-width:min(530px,88vw)}
+header h1 img{width:auto;height:clamp(57px,14vw,115px);object-fit:contain;margin:auto}
+.shelf{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));max-width:670px;margin:0 auto;gap:5px}
+.shelf img{width:100%;aspect-ratio:1;object-fit:contain}
+.shelf [aria-current="page"]{outline:2px solid #863cba;outline-offset:-4px}
+.inner{background:radial-gradient(ellipse at 5% 0,#ffdef4,transparent 40%),radial-gradient(ellipse at 99% 0,#dff9ff,transparent 41%),#fff}
+.games{margin:8px auto 0;padding:0 16px 24px;max-width:1040px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(155px,100%),1fr));gap:10px}
+.game img{width:100%}
+@media(max-width:600px){
+.showcase{aspect-ratio:auto;width:100%;padding:9px 10px 18px;background:linear-gradient(140deg,#ffe5f6 0%,#fff 35%,#fff 70%,#e3f6fc 100%)}
+.showcase [data-key]{position:static;width:auto;height:auto}
+.showcase h1{max-width:340px;margin:0 auto 5px}
+.showcase nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;max-width:470px;margin:auto}
+.showcase a img{aspect-ratio:1;object-fit:contain}
+.showcase h1 img{aspect-ratio:auto}
+.shelf{grid-template-columns:repeat(4,minmax(0,1fr));max-width:390px}
+.games{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:0 10px 16px}
+}
