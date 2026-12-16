@@ -35,3 +35,15 @@ header h1 img{width:auto;height:clamp(57px,14vw,115px);object-fit:contain;margin
 .shelf{grid-template-columns:repeat(4,minmax(0,1fr));max-width:390px}
 .games{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:0 10px 16px}
 }
+
+html{background:#fff}
+.lobby{background:#fff url(widescreen.png) center center / cover fixed no-repeat}
+.lobby .showcase{background:none}
+.inner{background:#fff url(widescreen.png) center top / cover fixed no-repeat}
+.games{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;padding-bottom:28px}
+.games .game{width:clamp(133px,14vw,162px)}
+@media(max-width:600px){
+.lobby,.inner{background:#fff url(widescreen.png) center top / auto 100vh fixed no-repeat}
+.games{gap:7px}
+.games .game{width:calc((100% - 7px) / 2);max-width:184px}
+}
